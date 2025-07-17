@@ -9,8 +9,8 @@ import { useGetAllProjectQuery } from "@/redux/api/project";
 const tabArray: string[] = [
   "all",
   "booking",
-  "e-Learning",
-  "e-Commerce",
+  "E-Learning",
+  "E-Commerce",
   "javascript",
   "landing Page",
   "portfolio",
@@ -24,6 +24,7 @@ const Project: React.FC = () => {
   // Pass the activeTab directly to the query
   const { data } = useGetAllProjectQuery(activeTab !== "all" ? activeTab : "");
   const projectData = data?.data;
+  console.log(projectData);
 
   // Log activeTab and projectData for debugging
   console.log("Active Tab:", activeTab);
